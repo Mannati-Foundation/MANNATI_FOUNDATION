@@ -1,0 +1,8 @@
+{
+  "name": "mannati-foundation",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start"
+  }
+}
