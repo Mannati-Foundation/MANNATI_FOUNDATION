@@ -627,7 +627,7 @@ const VolunteerPage = () => {
 
   const areasData = [
     {
-      image: "/Image/education1.jpg",
+      image: "/Image/education1.webp",
       title: "Teaching & Mentorship",
       description: "Help children learn, guide students, and inspire young minds. Share your knowledge and watch children grow."
     },
@@ -642,7 +642,7 @@ const VolunteerPage = () => {
       description: "Conduct workshops, training, and leadership sessions. Empower the next generation of leaders."
     },
     {
-      image: "/Image/plant3.jpg",
+      image: "/Image/plant3.webp",
       title: "Environmental Initiatives",
       description: "Take part in plantation drives, clean-up campaigns, and sustainability projects. Help protect our planet."
     },
@@ -702,7 +702,7 @@ const VolunteerPage = () => {
       <section className="hero">
         <div className="hero-background">
           <div className="hero-image-layer hero-image-1">
-            <img src="/Image/volleducation.jpg" alt="Teaching volunteers" />
+            <img src="/Image/volleducation.webp" alt="Teaching volunteers" />
           </div>
           <div className="hero-image-layer hero-image-2">
             <img src="/Image/vollfood.jpg" alt="Community service" />
@@ -711,7 +711,7 @@ const VolunteerPage = () => {
             <img src="/Image/vollplant.jpg" alt="Environmental work" />
           </div>
           <div className="hero-image-layer hero-image-4">
-            <img src="/Image/dog2.jpg" alt="Healthcare volunteering" />
+            <img src="/Image/dog2.webp" alt="Healthcare volunteering" />
           </div>
         </div>
 

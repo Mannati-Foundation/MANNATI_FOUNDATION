@@ -33,7 +33,7 @@ const SaveEnvironmentPage = () => {
   const campaignData = [
     {
       id: 1,
-      image: "/Image/plant3.jpg",
+      image: "/Image/plant3.webp",
       badge: "Active",
       badgeColor: "bg-green-600 text-white border-green-600",
       title: "Forest Conservation Initiative",
@@ -42,7 +42,7 @@ const SaveEnvironmentPage = () => {
     },
     {
       id: 2,
-      image: "/Image/ganga.jpg",
+      image: "/Image/ganga.webp",
       badge: "Urgent",
       badgeColor: "bg-red-600 text-white border-red-600",
       title: "Ganga Cleanup Project",
@@ -60,7 +60,7 @@ const SaveEnvironmentPage = () => {
     },
     {
       id: 4,
-      image: "/Image/plant4.jpg",
+      image: "/Image/plant4.webp",
       badge: "Featured",
       badgeColor: "bg-orange-600 text-white border-orange-600",
       title: "Wildlife Protection Program",
@@ -69,7 +69,7 @@ const SaveEnvironmentPage = () => {
     },
     {
       id: 5,
-      image: "/Image/plant3.jpg",
+      image: "/Image/plant3.webp",
       badge: "Growing",
       badgeColor: "bg-green-600 text-white border-green-600",
       title: "Sustainable Agriculture",
@@ -78,7 +78,7 @@ const SaveEnvironmentPage = () => {
     },
     {
       id: 6,
-      image: "/Image/plant4.jpg",
+      image: "/Image/plant4.webp",
       badge: "Critical",
       badgeColor: "bg-red-700 text-white border-red-700",
       title: "Climate Action Network",

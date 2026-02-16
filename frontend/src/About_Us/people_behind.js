@@ -32,7 +32,7 @@ const PeopleBehindPage = () => {
     {
       title: "Community Coordinators",
       subtitle: "Connecting Communities",
-      image: "/Image/pb1.png",
+      image: "/Image/pb1.webp",
       description: "Our community coordinators serve as the vital bridge between the Mannati Foundation and the villages and towns we serve. They understand local needs, build trust, and ensure our programs reach those who need them most.",
       features: [
         "Building relationships with local leaders and families",
@@ -45,7 +45,7 @@ const PeopleBehindPage = () => {
     {
       title: "Healthcare Volunteers",
       subtitle: "Healing Communities", 
-      image: "/Image/pb3.png",
+      image: "/Image/pb3.webp",
       description: "Dedicated medical professionals and volunteers who bring essential healthcare services directly to underserved communities. They organize medical camps, health awareness programs, and provide critical care where it's needed most.",
       features: [
         "Organizing mobile medical camps in remote areas",
@@ -58,7 +58,7 @@ const PeopleBehindPage = () => {
     {
       title: "Education Mentors",
       subtitle: "Empowering Minds",
-      image: "/Image/pb2.png", 
+      image: "/Image/pb2.webp", 
       description: "Passionate educators who believe every child deserves quality education. Our mentors work with children and youth to provide learning opportunities, skill development, and guidance for a brighter future.",
       features: [
         "Conducting educational workshops and classes",
@@ -71,7 +71,7 @@ const PeopleBehindPage = () => {
     {
       title: "Skill Trainers", 
       subtitle: "Building Futures",
-      image: "/Image/pb4.png",
+      image: "/Image/pb4.webp",
       description: "Expert trainers who empower women and youth with practical skills and vocational training. They help individuals develop marketable abilities that lead to sustainable employment and economic independence.",
       features: [
         "Vocational training in trades and crafts",

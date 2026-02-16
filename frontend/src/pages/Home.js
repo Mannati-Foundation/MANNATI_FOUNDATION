@@ -11,11 +11,11 @@ const MannatiFoundation = () => {
   }, []);
 
   const slideItems = [
-    { image: '/Image/homeeducation.jpeg', title: 'Education for All', text: 'Providing quality education to underprivileged children' },
+    { image: '/Image/homeeducation.webp', title: 'Education for All', text: 'Providing quality education to underprivileged children' },
     { image: '/Image/homehealrhcare.jpg', title: 'Healthcare Access', text: 'Medical camps and health awareness programs' },
     { image: '/Image/homefood.jpg', title: 'Food Security', text: 'Community kitchens feeding those in need' },
-    { image: '/Image/plant4.jpg', title: 'Environmental Care', text: 'Tree plantation and waste management initiatives' },
-    { image: '/Image/education1.jpg', title: 'Skill Development', text: 'Empowering communities through vocational training' },
+    { image: '/Image/plant4.webp', title: 'Environmental Care', text: 'Tree plantation and waste management initiatives' },
+    { image: '/Image/education1.webp', title: 'Skill Development', text: 'Empowering communities through vocational training' },
     { image: '/Image/women.png', title: 'Women Empowerment', text: 'Supporting women\'s rights and opportunities' },
   ];
 
@@ -114,7 +114,7 @@ const MannatiFoundation = () => {
         <div className="absolute inset-0 pointer-events-none z-10">
           <div className="absolute w-80 h-56 top-20 left-4 rounded-3xl overflow-hidden opacity-30 border-4 border-green-200/50 shadow-2xl transform -rotate-12 hover:opacity-40 transition-all duration-500">
             <img 
-              src="/Image/homedog2.jpg" 
+              src="/Image/homedog2.webp" 
               alt="Education Program" 
               className="w-full h-full object-cover filter saturate-110 contrast-105"
             />
@@ -132,7 +132,7 @@ const MannatiFoundation = () => {
 
           <div className="absolute w-64 h-44 top-1/2 right-4 rounded-3xl overflow-hidden opacity-25 border-4 border-green-200/50 shadow-2xl transform -rotate-6 hover:opacity-35 transition-all duration-500">
             <img 
-              src="/Image/homeeducation.jpeg" 
+              src="/Image/homeeducation.webp" 
               alt="Healthcare Program" 
               className="w-full h-full object-cover filter saturate-110 contrast-105"
             />
@@ -141,7 +141,7 @@ const MannatiFoundation = () => {
 
           <div className="absolute w-60 h-40 bottom-1/3 left-8 rounded-3xl overflow-hidden opacity-25 border-4 border-amber-200/50 shadow-2xl transform rotate-8 hover:opacity-35 transition-all duration-500">
             <img 
-              src="/Image/plant4.jpg" 
+              src="/Image/plant4.webp" 
               alt="Environmental Care" 
               className="w-full h-full object-cover filter saturate-110 contrast-105"
             />
@@ -276,7 +276,7 @@ const MannatiFoundation = () => {
             <div className="relative">
               <div className="relative h-[500px] sm:h-[600px] w-full max-w-lg mx-auto">
                 <img 
-                  src="/Image/homedog2.jpg" 
+                  src="/Image/homedog2.webp" 
                   alt="Community Program" 
                   className="absolute w-72 sm:w-80 h-56 sm:h-64 top-0 left-0 rounded-3xl shadow-2xl transition-all duration-300 filter saturate-110 contrast-105 border-4 border-green-300 transform -rotate-3 z-30 hover:scale-105"
                 />

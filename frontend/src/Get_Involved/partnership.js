@@ -57,7 +57,7 @@ const PartnershipPage = () => {
       
       {/* Header Banner */}
       <section className="relative bg-gradient-to-br from-green-600 to-amber-800 text-white py-16 overflow-hidden">
-        <div className="absolute inset-0 opacity-30" style={{backgroundImage: 'url(/Image/IMG3.png)', backgroundSize: 'contain', backgroundPosition: 'top'}}></div>
+        <div className="absolute inset-0 opacity-30" style={{backgroundImage: 'url(/Image/IMG3.webp)', backgroundSize: 'contain', backgroundPosition: 'top'}}></div>
         <div className="relative z-10 max-w-7xl mx-auto px-5">
           <div className="relative bg-gray-100 py-16 px-5 text-center rounded-lg">
             <h1 className="text-2xl md:text-3xl lg:text-5xl font-bold text-gray-800 uppercase tracking-wide">

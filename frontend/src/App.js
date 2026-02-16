@@ -47,6 +47,7 @@ import PrivateRoute from "./common/PrivateRoute";
 import ManageGallery from "./dashboard/pages/ManageGallery";
 import ManageVolunteers from "./dashboard/pages/ManageVolunteers";
 import ManageDonations from "./dashboard/pages/ManageDonations";
+import AdminMessages from "./dashboard/pages/AdminMessages";
 
 function App() {
   const location = useLocation();
@@ -139,6 +140,19 @@ function App() {
             </PrivateRoute>
           }
         />
+
+        {/* 📩 ADMIN MESSAGES */}
+<Route
+  path="/admin/messages"
+  element={
+    <PrivateRoute>
+      <DashboardLayout>
+        <AdminMessages />
+      </DashboardLayout>
+    </PrivateRoute>
+  }
+/>
+
       </Routes>
 
       {!isAdminRoute && <Footer />}

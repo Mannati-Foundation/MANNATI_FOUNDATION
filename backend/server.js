@@ -10,7 +10,7 @@ import authRoutes from "./routes/auth.routes.js";
 import donationRoutes from "./routes/donation.routes.js";
 import dashboardRoutes from "./routes/dashboard.routes.js";
 import galleryRoutes from "./routes/gallery.routes.js";
-
+import messageRoutes from "./routes/message.routes.js";
 
 // =========================
 // ENV + DATABASE
@@ -52,7 +52,7 @@ app.use("/api/volunteers", volunteerRoutes);
 app.use("/api/donations", donationRoutes);
 app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/gallery", galleryRoutes);
-
+app.use("/api/messages", messageRoutes);
 
 // =========================
 // 404 HANDLER

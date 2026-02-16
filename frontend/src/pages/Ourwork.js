@@ -172,11 +172,11 @@ const OurWorkPage = () => {
 
         {/* Floating Images */}
         <div className="absolute inset-0 pointer-events-none hidden lg:block">
-          <img src="/Image/ourworkdoctor.jpg" alt="Healthcare work" 
+          <img src="/Image/ourworkdoctor.webp" alt="Healthcare work" 
                className="absolute w-64 h-48 top-12 left-8 rounded-2xl shadow-2xl border-4 border-green-400 object-cover opacity-80 transform -rotate-6" />
           <img src="/Image/ourworkdog.jpeg" alt="Animal welfare" 
                className="absolute w-56 h-40 top-20 right-12 rounded-2xl shadow-2xl border-4 border-yellow-600 object-cover opacity-80 transform rotate-6" />
-          <img src="/Image/ourworkfood.png" alt="Food programs" 
+          <img src="/Image/ourworkfood.webp" alt="Food programs" 
                className="absolute w-60 h-44 bottom-20 left-12 rounded-2xl shadow-2xl border-4 border-green-600 object-cover opacity-80 transform rotate-3" />
           <img src="/Image/ouwworkfood.webp" alt="Community work" 
                className="absolute w-52 h-38 bottom-28 right-16 rounded-2xl shadow-2xl border-4 border-yellow-700 object-cover opacity-80 transform -rotate-5" />

@@ -6,35 +6,35 @@ const Campaigns = () => {
       id: 1,
       title: "Education for All Initiative",
       category: "Education",
-      image: "/Image/education1.jpg",
+      image: "/Image/education1.webp",
       description: "Building schools and providing educational resources in underserved communities to ensure every child has access to quality education."
     },
     {
       id: 2,
       title: "Mobile Health Clinics",
       category: "Healthcare",
-      image: "/Image/doctor1.jpg",
+      image: "/Image/doctor1.webp",
       description: "Bringing essential healthcare services to remote areas through fully equipped mobile medical units and trained staff."
     },
     {
       id: 3,
       title: "Reforestation Project",
       category: "Environment",
-      image: "/Image/plant4.jpg",
+      image: "/Image/plant4.webp",
       description: "Planting native trees and restoring degraded forest areas to combat climate change and preserve biodiversity."
     },
     {
       id: 4,
       title: "Animal Rescue & Care",
       category: "Animal Welfare",
-      image: "/Image/dog1.jpg",
+      image: "/Image/dog1.webp",
       description: "Rescuing, rehabilitating, and providing medical care for abandoned and injured animals while promoting adoption."
     },
     {
       id: 5,
       title: "Disaster Relief Fund",
       category: "Emergency Aid",
-      image: "/Image/Didaster.jpg",
+      image: "/Image/Didaster.webp",
       description: "Providing immediate emergency assistance including food, shelter, and medical aid to communities affected by natural disasters."
     },
     {
@@ -238,7 +238,7 @@ const Campaigns = () => {
             position: 'relative'
           }}>
             <img 
-              src="/Image/clearwater1.jpg" 
+              src="/Image/clearwater1.webp" 
               alt="Clean Water Initiative" 
               style={{
                 width: '100%',

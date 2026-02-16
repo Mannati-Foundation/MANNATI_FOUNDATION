@@ -7,13 +7,13 @@ const DonatePage = () => {
   const donationAreas = [
     {
       id: 1,
-      image: "/Image/education1.jpg",
+      image: "/Image/education1.webp",
       title: "Education",
       description: "School supplies, tuition, and scholarships for underprivileged children."
     },
     {
       id: 2,
-      image: "/Image/doctor1.jpg",
+      image: "/Image/doctor1.webp",
       title: "Healthcare",
       description: "Free medical camps, medicines, and awareness programs."
     },
@@ -25,19 +25,19 @@ const DonatePage = () => {
     },
     {
       id: 4,
-      image: "/Image/plant3.jpg",
+      image: "/Image/plant3.webp",
       title: "Environment",
       description: "Plantation drives, clean water initiatives, and sustainability programs."
     },
     {
       id: 5,
-      image: "/Image/food1.jpg",
+      image: "/Image/food1.webp",
       title: "Food & Relief",
       description: "Support for disaster-hit and undernourished communities."
     },
     {
       id: 6,
-      image: "/Image/dog1.jpg",
+      image: "/Image/dog1.webp",
       title: "Animal Welfare (Dogs)",
       description: "Rescue, vaccination, sterilization, and adoption support for stray dogs. Community awareness, feeding drives, and emergency care with local vets."
     }

@@ -110,7 +110,7 @@ const EnvironmentForestPage = () => {
       <section className="py-8 px-8">
         <div className="max-w-6xl mx-auto">
           <img 
-            src="/Imageourwork/envmiddle.jpg" 
+            src="/Imageourwork/envmiddle.webp" 
             alt="Environmental Conservation" 
             className="w-full h-64 md:h-96 object-cover object-top rounded-2xl shadow-lg hover:scale-105 transition-transform duration-300"
             onError={(e) => {
