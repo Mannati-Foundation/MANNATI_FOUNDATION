@@ -2,171 +2,165 @@ import React from 'react';
 
 const LegalRegistrationPage = () => {
   const registrationDetails = [
-    { icon: "fas fa-building", label: "Registered With", value: "Sub-Registrar" },
-    { icon: "fas fa-certificate", label: "Type", value: "Trust" },
-    { icon: "fas fa-hashtag", label: "Registration No", value: "7522" },
-    { icon: "fas fa-gavel", label: "Act Name", value: "The Indian Trusts Act, 1882" },
-    { icon: "fas fa-map-marker-alt", label: "City", value: "Patna" },
-    { icon: "fas fa-map", label: "State", value: "Bihar" },
-    { icon: "fas fa-calendar-check", label: "Date of Registration", value: "05-05-2025" }
+    { icon: "fas fa-landmark", label: "Authority", value: "Sub-Registrar" },
+    { icon: "fas fa-file-contract", label: "Entity Type", value: "Trust" },
+    { icon: "fas fa-fingerprint", label: "Registration No", value: "7522" },
+    { icon: "fas fa-balance-scale", label: "Governing Act", value: "The Indian Trusts Act, 1882" },
+    { icon: "fas fa-map-marker-alt", label: "Jurisdiction", value: "Patna, Bihar" },
+    { icon: "fas fa-calendar-alt", label: "Date Established", value: "May 02, 2025" }
   ];
 
   const officeBearers = [
-    { name: "Manish Kumar Thakur", role: "DIRECTOR", icon: "fas fa-user-tie" },
-    { name: "Aditi Kumari", role: "DIRECTOR", icon: "fas fa-user-tie" },
-    { name: "Prakash Kumar", role: "Treasurer", icon: "fas fa-user-tie" }
+    { name: "Manish Kumar Thakur", role: "Managing Treasure", icon: "fas fa-user-tie", desc: "Executive Oversight" },
+    { name: "Aditi Kumari", role: "Executive Treasure", icon: "fas fa-user-tie", desc: "Strategic Planning" },
+    { name: "Prakash Kumar", role: "Executive Treasure", icon: "fas fa-wallet", desc: "Financial Governance" }
   ];
 
   const workingSectors = [
-    "Civic Issues",
-    "Education & Literacy", 
-    "Environment & Forests",
-    "Health & Family Welfare",
-    "Animal Welfare"
-  ];
-
-  const contactDetails = [
-    {
-      label: "Address",
-      value: "FIRST Floor, O1, House of Prince Kumar, Main Road, Behind Blue Diamond Hospital, KRITINAGAR, B.H. Colony, Patna, Bihar - 800026"
-    },
-    {
-      label: "Email",
-      value: "support@mannatifoundation.org"
-    },
-    {
-      label: "Mobile", 
-      value: "9471087724"
-    }
+    { title: "Civic Issues", icon: "fa-users-cog" },
+    { title: "Education & Literacy", icon: "fa-book-reader" },
+    { title: "Environment & Forests", icon: "fa-leaf" },
+    { title: "Health & Family Welfare", icon: "fa-heartbeat" },
+    { title: "Animal Welfare", icon: "fa-paw" }
   ];
 
   return (
-    <div className="font-sans leading-relaxed text-gray-700 bg-gradient-to-br from-yellow-50 via-yellow-25 to-white overflow-x-hidden">
-      
-      {/* Hero Section */}
-      <section className="h-screen min-h-96 bg-gradient-to-br from-amber-900 via-amber-800 via-yellow-200 via-yellow-100 to-yellow-50 flex items-center justify-center text-center text-white relative overflow-hidden">
-        {/* Background Pattern */}
-        <div className="absolute inset-0 opacity-80">
-          <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-yellow-100/20 via-amber-800/20 to-transparent"></div>
-          <div className="absolute top-20 left-48 w-40 h-40 bg-yellow-100/10 rounded-full"></div>
-          <div className="absolute bottom-32 right-32 w-60 h-60 bg-yellow-100/8 rounded-full"></div>
-        </div>
-        
-        <div className="relative z-10 max-w-4xl px-8">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 bg-gradient-to-r from-gray-800 to-amber-800 bg-clip-text text-transparent">
-            MANNATI FOUNDATION TRUST
+    <div className="min-h-screen bg-[#FDFDFD] text-slate-800 font-sans selection:bg-amber-100 selection:text-amber-900">
+      {/* Professional Font Import */}
+      <style>
+        {`@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+          .font-heading { font-family: 'Playfair Display', serif; }
+          .font-main { font-family: 'Inter', sans-serif; }`}
+      </style>
+
+      {/* --- MINIMALIST HERO --- */}
+      <section className="relative py-24 px-6 bg-slate-900 overflow-hidden">
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-amber-500/10 to-transparent"></div>
+        <div className="max-w-6xl mx-auto relative z-10">
+          <span className="text-amber-500 font-bold tracking-[0.3em] uppercase text-xs mb-4 block">Compliance & Transparency</span>
+          <h1 className="font-heading text-4xl md:text-6xl text-white mb-6 leading-tight">
+            Legal Registration <br />& <span className="italic text-amber-400">Governance</span>
           </h1>
-          <p className="text-lg md:text-xl lg:text-2xl font-light text-gray-700">
-            Registered under The Indian Trusts Act, 1882
+          <p className="font-main text-slate-400 max-w-2xl text-lg font-light leading-relaxed">
+            The Mannati Foundation Trust is a legally recognized non-profit entity committed to statutory compliance and ethical operation under the Indian regulatory framework.
           </p>
         </div>
       </section>
 
-      {/* Main Content */}
-      <div className="max-w-6xl mx-auto px-8 py-20">
-        
-        {/* NPO Details Cards */}
-        <section className="mb-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-            <div className="bg-white rounded-3xl p-8 shadow-lg border border-yellow-100 text-center transition-all duration-300 hover:-translate-y-3 hover:shadow-xl">
-              <div className="w-16 h-16 bg-gradient-to-br from-amber-800 to-amber-700 rounded-2xl flex items-center justify-center text-white text-2xl mx-auto mb-4 shadow-lg">
-                <i className="fas fa-id-card"></i>
-              </div>
-              <div className="text-lg font-semibold text-amber-900 mb-2">DARPAN ID</div>
-              <div className="text-2xl font-bold text-gray-800">BR/2025/0775515</div>
+      <div className="max-w-6xl mx-auto px-6 -mt-12 relative z-20">
+        {/* --- KEY IDENTIFIERS BAR --- */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200 border border-slate-200 rounded-2xl overflow-hidden shadow-2xl">
+          <div className="bg-white p-8 flex items-center gap-6">
+            <div className="w-14 h-14 bg-amber-50 rounded-xl flex items-center justify-center text-amber-600 text-2xl">
+              <i className="fas fa-id-badge"></i>
             </div>
-            
-            <div className="bg-white rounded-3xl p-8 shadow-lg border border-yellow-100 text-center transition-all duration-300 hover:-translate-y-3 hover:shadow-xl">
-              <div className="w-16 h-16 bg-gradient-to-br from-amber-800 to-amber-700 rounded-2xl flex items-center justify-center text-white text-2xl mx-auto mb-4 shadow-lg">
-                <i className="fas fa-calendar-alt"></i>
-              </div>
-              <div className="text-lg font-semibold text-amber-900 mb-2">Registration Date</div>
-              <div className="text-2xl font-bold text-gray-800">14-08-2025</div>
+            <div>
+              <p className="text-xs uppercase tracking-widest text-slate-400 font-bold mb-1">Certificate No.</p>
+              <p className="text-2xl font-main font-bold text-slate-900 tracking-tight">IN-BR-2500845323</p>
             </div>
           </div>
-        </section>
+          <div className="bg-white p-8 flex items-center gap-6">
+            <div className="w-14 h-14 bg-green-50 rounded-xl flex items-center justify-center text-green-600 text-2xl">
+              <i className="fas fa-check-circle"></i>
+            </div>
+            <div>
+              <p className="text-xs uppercase tracking-widest text-slate-400 font-bold mb-1">Registration Status</p>
+              <p className="text-2xl font-main font-bold text-slate-900 tracking-tight">Active / Verified</p>
+            </div>
+          </div>
+        </div>
 
-        {/* Registration Details */}
-        <section className="mb-16">
-          <h2 className="text-3xl md:text-4xl font-semibold text-center mb-8 text-amber-900 relative">
-            Registration Details
-            <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-amber-800 to-yellow-200 rounded-full"></div>
-          </h2>
-          <div className="bg-white rounded-3xl p-10 shadow-lg border border-yellow-100 backdrop-blur-sm">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {registrationDetails.map((detail, index) => (
-                <div key={index} className="flex items-center p-4 bg-yellow-50 rounded-xl transition-all duration-300 hover:bg-yellow-100 hover:translate-x-1 border-l-4 border-amber-800">
-                  <i className={`${detail.icon} text-xl text-amber-800 mr-4 w-6`}></i>
-                  <div>
-                    <div className="text-sm text-amber-900 font-medium mb-1">{detail.label}</div>
-                    <div className="text-lg font-semibold text-gray-800">{detail.value}</div>
-                  </div>
+        <div className="grid lg:grid-cols-3 gap-12 mt-20">
+          
+          {/* --- LEFT: LEGAL DATA TABLE --- */}
+          <div className="lg:col-span-2">
+            <h2 className="font-heading text-3xl mb-8 flex items-center gap-4">
+              Statutory Details
+              <div className="h-px flex-1 bg-slate-100"></div>
+            </h2>
+            <div className="bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm">
+              <table className="w-full text-left border-collapse">
+                <tbody>
+                  {registrationDetails.map((detail, idx) => (
+                    <tr key={idx} className="border-b border-slate-50 last:border-0 hover:bg-slate-50/50 transition-colors">
+                      <td className="py-5 px-8 w-12 text-slate-400">
+                        <i className={detail.icon}></i>
+                      </td>
+                      <td className="py-5 px-4 font-semibold text-slate-500 text-sm uppercase tracking-wider w-48">
+                        {detail.label}
+                      </td>
+                      <td className="py-5 px-8 font-main font-medium text-slate-900">
+                        {detail.value}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            {/* --- WORKING SECTORS --- */}
+            <h2 className="font-heading text-3xl mt-16 mb-8 flex items-center gap-4">
+              Mission Scope
+              <div className="h-px flex-1 bg-slate-100"></div>
+            </h2>
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+              {workingSectors.map((sector, idx) => (
+                <div key={idx} className="p-6 bg-white border border-slate-100 rounded-2xl hover:border-amber-200 hover:shadow-md transition-all group">
+                  <i className={`fas ${sector.icon} text-amber-500 mb-4 block text-xl group-hover:scale-110 transition-transform`}></i>
+                  <span className="font-main font-semibold text-slate-800 text-sm leading-tight block">{sector.title}</span>
                 </div>
               ))}
             </div>
           </div>
-        </section>
 
-        {/* Office Bearers */}
-        <section className="mb-16">
-          <h2 className="text-3xl md:text-4xl font-semibold text-center mb-8 text-amber-900 relative">
-            Office Bearers
-            <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-amber-800 to-yellow-200 rounded-full"></div>
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {officeBearers.map((bearer, index) => (
-              <div key={index} className="bg-white rounded-3xl p-8 text-center shadow-lg border border-yellow-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl relative overflow-hidden group">
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-yellow-50/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-500"></div>
-                <div className="relative z-10">
-                  <div className="w-18 h-18 bg-gradient-to-br from-amber-800 to-amber-700 rounded-full flex items-center justify-center text-white text-3xl mx-auto mb-6 shadow-lg">
-                    <i className={bearer.icon}></i>
+          {/* --- RIGHT: LEADERSHIP & CONTACT --- */}
+          <div className="space-y-12">
+            {/* Leadership */}
+            <div>
+              <h2 className="font-heading text-2xl mb-8">Board of Trustees</h2>
+              <div className="space-y-4">
+                {officeBearers.map((bearer, idx) => (
+                  <div key={idx} className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-4">
+                    <div className="w-12 h-12 bg-slate-900 text-white rounded-full flex items-center justify-center">
+                      <i className={bearer.icon}></i>
+                    </div>
+                    <div>
+                      <h4 className="font-main font-bold text-slate-900 leading-none mb-1">{bearer.name}</h4>
+                      <p className="text-xs text-amber-600 font-bold uppercase tracking-widest">{bearer.role}</p>
+                    </div>
                   </div>
-                  <h3 className="text-xl font-semibold text-gray-800 mb-2">{bearer.name}</h3>
-                  <p className="text-lg text-amber-800 font-medium">{bearer.role}</p>
+                ))}
+              </div>
+            </div>
+
+            {/* Official Contact Box */}
+            <div className="bg-amber-50 rounded-[2rem] p-8 border border-amber-100">
+              <h2 className="font-heading text-2xl mb-6 text-amber-900">Registered Office</h2>
+              <div className="space-y-6">
+                <div className="flex gap-4">
+                  <i className="fas fa-map-marked-alt text-amber-600 mt-1"></i>
+                  <p className="text-sm text-slate-700 leading-relaxed font-main">
+                   Bhootnath Rd, behind Blue Diamond Hospital Kriti Nagar, Agamkuan, Vijay Nagar Patna, Bihar 800026 — India
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-amber-200/50 space-y-3">
+                  <a href="mailto:support@mannatifoundation.org" className="flex items-center gap-3 text-sm font-semibold text-slate-800 hover:text-amber-700 transition-colors">
+                    <i className="fas fa-envelope text-amber-600"></i>
+                    support@mannatifoundation.org
+                  </a>
+                  <a href="tel:9471087724" className="flex items-center gap-3 text-sm font-semibold text-slate-800 hover:text-amber-700 transition-colors">
+                    <i className="fas fa-phone-alt text-amber-600"></i>
+                    +91 94710 87724
+                  </a>
                 </div>
               </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Working Sectors */}
-        <section className="mb-16">
-          <h2 className="text-3xl md:text-4xl font-semibold text-center mb-8 text-amber-900 relative">
-            Working Sectors
-            <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-amber-800 to-yellow-200 rounded-full"></div>
-          </h2>
-          <div className="bg-white rounded-3xl p-10 shadow-lg border border-yellow-100">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {workingSectors.map((sector, index) => (
-                <div key={index} className="flex items-center p-4 bg-yellow-50 rounded-xl transition-all duration-300 hover:bg-yellow-100 hover:translate-x-1">
-                  <div className="w-5 h-5 bg-gradient-to-br from-amber-800 to-amber-700 rounded-full flex items-center justify-center text-white text-xs mr-4">
-                    <i className="fas fa-check"></i>
-                  </div>
-                  <div className="font-medium text-gray-800">{sector}</div>
-                </div>
-              ))}
             </div>
           </div>
-        </section>
 
-        {/* Contact Details */}
-        <section className="mb-16">
-          <h2 className="text-3xl md:text-4xl font-semibold text-center mb-8 text-amber-900 relative">
-            Contact Details
-            <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-16 h-1 bg-gradient-to-r from-amber-800 to-yellow-200 rounded-full"></div>
-          </h2>
-          <div className="bg-white/90 backdrop-blur-sm rounded-3xl p-10 shadow-lg border border-yellow-200">
-            {contactDetails.map((contact, index) => (
-              <div key={index} className="flex items-start mb-8 last:mb-0 p-4 bg-yellow-25 rounded-xl transition-all duration-300 hover:bg-yellow-100 hover:-translate-y-1">
-                <div className="flex-1">
-                  <div className="text-lg font-semibold text-amber-900 mb-1">{contact.label}</div>
-                  <div className="text-gray-800 leading-relaxed">{contact.value}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+        </div>
       </div>
+
+
     </div>
   );
 };

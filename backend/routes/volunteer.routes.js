@@ -5,13 +5,29 @@ import {
   updateStatus,
   deleteVolunteer
 } from "../controllers/volunteer.controller.js";
-import auth from "../middleware/auth.middleware.js";
+
+import protect from "../middleware/auth.middleware.js";
 
 const router = express.Router();
 
+/* ===============================
+   CREATE VOLUNTEER (Public)
+================================= */
 router.post("/add", createVolunteer);
-router.get("/all", auth, getVolunteers);
-router.put("/status/:id", auth, updateStatus);
-router.delete("/:id", auth, deleteVolunteer);   // ✅ ADD THIS LINE
+
+/* ===============================
+   GET ALL VOLUNTEERS (Protected)
+================================= */
+router.get("/all", protect, getVolunteers);
+
+/* ===============================
+   UPDATE STATUS (Protected)
+================================= */
+router.put("/status/:id", protect, updateStatus);
+
+/* ===============================
+   DELETE VOLUNTEER (Protected)
+================================= */
+router.delete("/:id", protect, deleteVolunteer);
 
 export default router;

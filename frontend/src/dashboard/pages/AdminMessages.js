@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 
+const API = process.env.REACT_APP_API_URL;
+
 export default function AdminDonationsStyleMessages() {
   const [messages, setMessages] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -9,7 +11,7 @@ export default function AdminDonationsStyleMessages() {
   const loadMessages = async () => {
     try {
       setLoading(true);
-      const res = await fetch("http://localhost:5000/api/messages");
+      const res = await fetch(`${API}/api/messages`);
       const data = await res.json();
       setMessages(data || []);
     } catch (err) {
@@ -24,27 +26,28 @@ export default function AdminDonationsStyleMessages() {
     loadMessages();
   }, []);
 
-  const approve = async id => {
-    await fetch(`http://localhost:5000/api/messages/${id}/approve`, {
+  const approve = async (id) => {
+    await fetch(`${API}/api/messages/${id}/approve`, {
       method: "PATCH",
     });
     loadMessages();
   };
 
-  const unapprove = async id => {
-    await fetch(`http://localhost:5000/api/messages/${id}/unapprove`, {
+  const unapprove = async (id) => {
+    await fetch(`${API}/api/messages/${id}/unapprove`, {
       method: "PATCH",
     });
     loadMessages();
   };
 
-  const remove = async id => {
+  const remove = async (id) => {
     if (!window.confirm("Delete message?")) return;
-    await fetch(`http://localhost:5000/api/messages/${id}`, {
+    await fetch(`${API}/api/messages/${id}`, {
       method: "DELETE",
     });
     loadMessages();
   };
+
 
   const filteredMessages = useMemo(() => {
     return messages.filter(m => {

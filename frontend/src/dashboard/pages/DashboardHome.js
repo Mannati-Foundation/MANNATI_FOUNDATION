@@ -9,7 +9,7 @@ import {
   CartesianGrid,
 } from "recharts";
 
-const API = "http://localhost:5000";
+const API = process.env.REACT_APP_API_URL;
 
 export default function DashboardHome() {
   const [stats, setStats] = useState(null);
@@ -23,7 +23,7 @@ export default function DashboardHome() {
         const statsRes = await fetch(`${API}/api/dashboard/stats`, {
           headers: { Authorization: localStorage.getItem("adminToken") },
         });
-        const statsData = await statsRes.json();
+        const statsData = statsRes.ok ? await statsRes.json() : {};
 
         // Messages
         const msgRes = await fetch(`${API}/api/messages`);

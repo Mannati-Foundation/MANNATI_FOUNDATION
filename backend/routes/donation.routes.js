@@ -1,11 +1,16 @@
-const express = require("express");
-const Donation = require("../models/Donation");
-const auth = require("../middleware/auth.middleware");
-const PDFDocument = require("pdfkit");
-const path = require("path");
-const fs = require("fs");
+import express from "express";
+import Donation from "../models/Donation.js";
+import protect from "../middleware/auth.middleware.js";
+import PDFDocument from "pdfkit";
+import path from "path";
+import fs from "fs";
+import { fileURLToPath } from "url";
+
 
 const router = express.Router();
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
 
 /* ============================
    Add Donation (Public)
@@ -23,7 +28,7 @@ router.post("/add", async (req, res) => {
 /* ============================
    Get All Donations (Admin)
 ============================ */
-router.get("/all", auth, async (req, res) => {
+router.get("/all", protect, async (req, res) => {
   try {
     const data = await Donation.find().sort({ createdAt: -1 });
     res.json(data);
@@ -35,7 +40,7 @@ router.get("/all", auth, async (req, res) => {
 /* ============================
    Update Donation Status (Admin)
 ============================ */
-router.put("/status/:id", auth, async (req, res) => {
+router.put("/status/:id", protect, async (req, res) => {
   try {
     await Donation.findByIdAndUpdate(req.params.id, {
       status: req.body.status,
@@ -49,7 +54,7 @@ router.put("/status/:id", auth, async (req, res) => {
 /* ============================
    Delete Donation (Admin)
 ============================ */
-router.delete("/delete/:id", auth, async (req, res) => {
+router.delete("/delete/:id", protect, async (req, res) => {
   try {
     await Donation.findByIdAndDelete(req.params.id);
     res.json({ success: true, message: "Donation deleted" });
@@ -61,7 +66,7 @@ router.delete("/delete/:id", auth, async (req, res) => {
 /* ============================
    Dashboard Donation Stats
 ============================ */
-router.get("/stats", auth, async (req, res) => {
+router.get("/stats", protect, async (req, res) => {
   try {
     const stats = await Donation.aggregate([
       { $group: { _id: null, sum: { $sum: "$amount" }, count: { $sum: 1 } } }
@@ -251,6 +256,6 @@ const generateReceipt = async (req, res) => {
   }
 };
 
-router.get("/receipt/:id", auth, generateReceipt);
+router.get("/receipt/:id", protect, generateReceipt);
 
-module.exports = router;
+export default router;

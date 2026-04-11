@@ -11,13 +11,18 @@ import donationRoutes from "./routes/donation.routes.js";
 import dashboardRoutes from "./routes/dashboard.routes.js";
 import galleryRoutes from "./routes/gallery.routes.js";
 import messageRoutes from "./routes/message.routes.js";
+import createAdmin from "./utils/createAdmin.js";
+
 
 // =========================
 // ENV + DATABASE
 // =========================
 
 dotenv.config();
-connectDB();
+connectDB().then(() => {
+  createAdmin();
+});
+
 
 
 // =========================

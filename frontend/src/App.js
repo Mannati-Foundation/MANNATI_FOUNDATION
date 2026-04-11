@@ -13,6 +13,7 @@ import Getinvolved from "./pages/Getinvolved";
 import Contact from "./pages/contact";
 import Campaigns from "./pages/campaigns";
 import Terms from "./pages/terms_&_conditions";
+import PrivacyPolicy from "./pages/Privacy_Policy";
 import Login from "./pages/Login";
 import VolunteerForm from "./pages/VolunteerForm";
 import DonationForm from "./pages/DonationForm";
@@ -23,6 +24,7 @@ import Legal from "./About_Us/legal_registration";
 import Mission from "./About_Us/mission";
 import Vision from "./About_Us/our_vision";
 import People from "./About_Us/people_behind";
+
 
 /* Campaigns */
 import SaveEnv from "./Campaigns/save_enviornment";
@@ -66,6 +68,7 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/campaigns" element={<Campaigns />} />
         <Route path="/terms" element={<Terms />} />
+        <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/login" element={<Login />} />
         <Route path="/volunteer-apply" element={<VolunteerForm />} />
         <Route path="/donate-now" element={<DonationForm />} />
@@ -76,6 +79,7 @@ function App() {
         <Route path="/about/mission" element={<Mission />} />
         <Route path="/about/vision" element={<Vision />} />
         <Route path="/about/people" element={<People />} />
+        
 
         {/* Campaign Sub Pages */}
         <Route path="/campaigns/save-environment" element={<SaveEnv />} />

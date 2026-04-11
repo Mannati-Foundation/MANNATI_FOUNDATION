@@ -19,3 +19,5 @@ const messageSchema = new mongoose.Schema(
 );
 
 export default mongoose.model("Message", messageSchema);
+
+// ✅ ADD THIS FUNCTION AT THE BOTTOM
